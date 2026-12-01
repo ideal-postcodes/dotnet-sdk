@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <RootNamespace>IdealPostcodes</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsAotCompatible Condition="'$(TargetFramework)' == 'net8.0'">true</IsAotCompatible>
+
+    <PackageId>IdealPostcodes</PackageId>
+    <Version>0.1.0</Version> <!-- x-release-please-version -->
+    <Authors>Ideal Postcodes</Authors>
+    <Company>Ideal Postcodes</Company>
+    <Description>.NET client for the Ideal Postcodes API: UK and international address search, postcode lookup, address cleanse and key management</Description>
+    <PackageTags>ideal-postcodes;address;postcode;postcode-lookup;address-finder;uk;sdk;api</PackageTags>
+    <PackageProjectUrl>https://docs.ideal-postcodes.co.uk/docs/sdks/dotnet</PackageProjectUrl>
+    <!-- The public mirror the package is published from -->
+    <RepositoryUrl>https://github.com/ideal-postcodes/dotnet-sdk</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="System.Text.Json" Version="[8.0.5,)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="" />
+    <InternalsVisibleTo Include="IdealPostcodes.Tests" Key="0024000004800000140100000602000000240000525341310008000001000100bb6aed26deda3ab4a3489a398723c03e607229ed77b62e0adf070fe1fe0dd03211535861fb81553cd319007577b574cb17ed9c54a13f47c27574daa72bfd6ad1700d90c7c26c2ebd31e3e8a43c061880436e91e1cb1e0d9b7830d160103f9019b9d964ea225a3cff374705844dada9a99362d4ee3bbfa7c155df19339442bd9a2822aa83110b9fe4974c6de09e8ad70488d09423d08ec71bd0440c19851e0890daa864ee38585498224393aae66b758227970f3f71ed7708cbf846cf2734968fab424d9f1afb1fd155c292d85ca2f87975983df70d4e17812cb2ff7339a8a968d334f0fb7a326b60868b966df4411d46d9a04fc41ba02e856d70723d6e7eedb2" />
+  </ItemGroup>
+</Project>
