@@ -11,7 +11,7 @@ namespace IdealPostcodes;
 
 /// <summary>One of 2 classes, chosen by the fields the API sent.</summary>
 /// <remarks>
-/// Pattern-match on the class: <c>AddressSuggestion</c>, <c>UkAddressSuggestion</c>.
+/// Pattern-match on the class: <c>UkAddressSuggestion</c>, <c>AddressSuggestion</c>.
 /// </remarks>
 [JsonConverter(typeof(AutocompleteResultHitConverter))]
 public interface IAutocompleteResultHit
@@ -19,7 +19,7 @@ public interface IAutocompleteResultHit
     /// <summary>Globally unique internally generated identifier for an address</summary>
     string Id { get; }
 
-    /// <summary>Address Suggestion to be displayed to the user</summary>
+    /// <summary>Address suggestion for a given query.</summary>
     string Suggestion { get; }
 }
 
@@ -41,11 +41,11 @@ internal sealed class AutocompleteResultHitConverter : JsonConverter<IAutocomple
     {
         switch (value)
         {
-            case AddressSuggestion variant:
-                JsonSerializer.Serialize(writer, variant, JsonContext.Default.AddressSuggestion);
-                break;
             case UkAddressSuggestion variant:
                 JsonSerializer.Serialize(writer, variant, JsonContext.Default.UkAddressSuggestion);
+                break;
+            case AddressSuggestion variant:
+                JsonSerializer.Serialize(writer, variant, JsonContext.Default.AddressSuggestion);
                 break;
             default:
                 throw new JsonException($"{value.GetType()} is not a AutocompleteResultHit variant.");

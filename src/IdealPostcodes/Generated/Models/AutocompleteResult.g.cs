@@ -11,6 +11,7 @@ namespace IdealPostcodes;
 /// <summary>AutocompleteResponseResult</summary>
 public sealed class AutocompleteResult
 {
+    /// <summary>UK hits (the default <c>GBR</c> context) take the UK Address Suggestion shape, with <c>udprn</c>, optional <c>umprn</c> and populated <c>urls</c>. Hits in other contexts take the Address Suggestion shape, whose <c>urls</c> is empty.</summary>
     [JsonPropertyName("hits")]
     [JsonConverter(typeof(Json.LenientListConverter<IAutocompleteResultHit>))]
     public IReadOnlyList<IAutocompleteResultHit> Hits { get; set; } = [];

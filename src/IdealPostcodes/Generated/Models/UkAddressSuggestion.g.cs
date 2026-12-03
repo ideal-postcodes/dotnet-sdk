@@ -14,7 +14,7 @@ namespace IdealPostcodes;
 ///
 /// UK Address Suggestions will return a UDPRN attribute if it references a deliverable endpoint found on Royal Mail's Postcode Address File dataset.
 ///
-/// UK Address Suggestion will return a UMPRN if it references a multiple occupancy premise found on Royal Mail's Multiple Residence dataset.
+/// UK Address Suggestions will return a UMPRN if it references a multiple occupancy premise found on Royal Mail's Multiple Residence dataset.
 /// </remarks>
 public sealed class UkAddressSuggestion : IAutocompleteResultHit
 {

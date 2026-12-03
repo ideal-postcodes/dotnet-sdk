@@ -24,7 +24,7 @@ public sealed class GbrCleanseMatch : ICleanseResponseResult
     [JsonPropertyName("count")]
     public long Count { get; set; }
 
-    /// <summary>A score represented as a number between 1 and 0. Fit compares the address elements present in your query against the matching address elements. It does not incorporate elements you have not presented in the score. A partial address (e.g. 12 Pye Green Road) will have a fit of 1 even though it is missing post town and postcode. Its confidence score will be less than 1 however because it is missing some crucial elements.</summary>
+    /// <summary>A score represented as a number between 1 and 0. Fit compares the address elements present in your query against the matching address elements. It does not incorporate elements you have not presented in the score. A partial address (e.g. 12 Pye Green Road) will have a fit of 1 even though it is missing post town and postcode. Its confidence score will be less than 1, however, because it is missing some crucial elements.</summary>
     [JsonPropertyName("fit")]
     public double Fit { get; set; }
 

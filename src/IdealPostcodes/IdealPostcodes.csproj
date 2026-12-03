@@ -7,7 +7,7 @@
     <IsAotCompatible Condition="'$(TargetFramework)' == 'net8.0'">true</IsAotCompatible>
 
     <PackageId>IdealPostcodes</PackageId>
-    <Version>0.1.0</Version> <!-- x-release-please-version -->
+    <Version>0.1.1</Version> <!-- x-release-please-version -->
     <Authors>Ideal Postcodes</Authors>
     <Company>Ideal Postcodes</Company>
     <Description>.NET client for the Ideal Postcodes API: UK and international address search, postcode lookup, address cleanse and key management</Description>
