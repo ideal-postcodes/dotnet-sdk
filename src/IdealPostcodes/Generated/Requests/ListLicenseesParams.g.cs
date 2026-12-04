@@ -16,7 +16,7 @@ public sealed class ListLicenseesParams
     /// <summary>Limit</summary>
     public int? Limit { get; set; }
 
-    /// <summary>Filter results by licensee name. Can be shortened to <c>q=</c></summary>
+    /// <summary>Filter results by licensee name. <c>q</c> is accepted as an alias.</summary>
     public string? Query { get; set; }
 
     internal void AddTo(QueryString query)

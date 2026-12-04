@@ -10,13 +10,13 @@ namespace IdealPostcodes;
 /// <summary>Query parameters for <c>FindPlaceAsync</c>.</summary>
 public sealed class FindPlaceParams
 {
-    /// <summary>Specifies the place to query. Can be shortened to <c>q=</c></summary>
+    /// <summary>Specifies the place to query. <c>q</c> is accepted as an alias.</summary>
     public string? Query { get; set; }
 
     /// <summary>Filter by Country</summary>
     public string? CountryIso { get; set; }
 
-    /// <summary>Bias by Country Bias by country ISO code. Uses 3 letter country code (ISO 3166-1) standard. Bias by multiple countries with a comma separated list. E.g. <c>GBR,IRL</c></summary>
+    /// <summary>Bias by country ISO code Boost addresses in the given country, as a 3 letter ISO 3166-1 code. Bias by multiple countries with a comma-separated list, e.g. <c>GBR,IRL</c>.</summary>
     public string? BiasCountryIso { get; set; }
 
     /// <summary>Bias by Geolocation</summary>

@@ -22,7 +22,7 @@ public interface ICleanseResponseResult
     /// <summary>The number of addresses we matched to the input. We return the closest match by default.</summary>
     long Count { get; }
 
-    /// <summary>A score represented as a number between 1 and 0. Fit compares the address elements present in your query against the matching address elements. It does not incorporate elements you have not presented in the score. A partial address (e.g. 12 Pye Green Road) will have a fit of 1 even though it is missing post town and postcode. Its confidence score will be less than 1, however, because it is missing some crucial elements.</summary>
+    /// <summary>A score represented as a number between 1 and 0. Fit compares the address elements present in your query against the matching address elements. It does not incorporate elements you have not presented in the score. Fit and <c>confidence</c> are usually equal. Base decisions on <c>confidence</c>.</summary>
     double Fit { get; }
 
     /// <summary>A confidence score represented as a number between 1 and 0. 1 indicates a full match. 0 indicates no complete matching elements.</summary>
